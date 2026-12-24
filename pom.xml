@@ -58,6 +58,13 @@
             <artifactId>razorpay-java</artifactId>
             <version>1.4.10</version>
         </dependency>
+
+        <dependency>
+            <groupId>com.stripe</groupId>
+            <artifactId>stripe-java</artifactId>
+            <version>35.0.0</version>
+        </dependency>
+
     </dependencies>
 
     <build>
